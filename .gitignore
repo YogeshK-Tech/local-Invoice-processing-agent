@@ -1,0 +1,18 @@
+# Dependencies
+node_modules/
+config/node_modules/
+
+# OCR Data
+eng.traineddata
+
+# Credentials & Config
+config/google-credentials.json
+.env
+
+# Uploads & Temp
+uploads/*
+!uploads/.gitkeep
+
+# Logs & System
+*.log
+.DS_Store
